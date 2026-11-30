@@ -3,6 +3,7 @@
 这份清单按场景收集 AI 编程相关的产品、文档、规范驱动开发资料和开源项目。
 
 - **产品**：商业产品和托管服务，包括编程 Agent、设计工具和模型套餐。
+- **编程模型中转**：第三方模型接口。一个密钥转发多家模型，价格、倍率和可用模型以各站当时页面为准。
 - **文档**和**笔记**：教程、手册和学习笔记。
 - **规范驱动开发**：先把需求和计划写成仓库里的文件，再让 Agent 写代码。这一节有讲解视频，以及 OpenSpec、Superpowers、Spec Kit 等仓库。
 - **开源**：按用途分成编程 Agent、工作台、Harness 与 Skills、规范与上下文、代码理解、代码审查、设计与 UI、模型网关、沙箱、垂直应用、教程和资源清单。每类按条目上的 GitHub Star 从高到低排列。2026-10-04 已在清单里的 Star 仍用当天的数字，2026-11-28 和 2026-11-30 新补的条目用当天的数字。
@@ -19,20 +20,7 @@
 - [agy-fast](https://github.com/INK-Q/agy-fast)
 - [oar](https://github.com/botiverse/oar)
 - [apiranking](https://apiranking.com/)
-- [augmunt](https://www.augmunt.com/)
-- [wandapi](https://wandapi.ai/zh)
 - [aiapi](https://github.com/frank36512/aiapi)
-- [codebyai](https://www.codebyai.net/)
-- [tokenmilo](https://www.tokenmilo.com/zh/)
-- [xuanshuapi](https://www.xuanshuapi.com/)
-- [uuapi](https://uuapi.io/)
-- [hapiopen](https://hapiopen.cc/)
-- [apikey](https://apikey.fan/)
-- [flapcode](https://flapcode.com/)
-- [cctk](https://www.cctk.ai/home)
-- [DeepBricks](https://deepbricks.ai/)
-- [AICodeWith](https://aicodewith.ai/)
-- [FastAI](https://www.fastaitoken.com/)
 - [t3code](https://github.com/pingdotgg/t3code)
 - [addyosmani-agent-skills-zh](https://github.com/vinvcn/addyosmani-agent-skills-zh)
 - [mattpocock-skills-zh](https://github.com/devcxl/mattpocock-skills-zh)
@@ -133,6 +121,62 @@
 - [trypear](https://trypear.ai/)
 
   PearAI，开源 AI 代码编辑器。内置 AI 对话、PearAI Creator 和 AI 调试，用来在一个编辑器里做下一个项目。它是完整编辑器，不是某个 IDE 的插件。
+
+#### 编程模型中转
+
+第三方模型接口，不是厂商官方 API。一个密钥转发多家模型。价格、倍率、额度和返回的模型是否与官方一致，以各站当时页面和实际调用为准。
+
+- [WandAPI](https://wandapi.ai/zh)
+
+  多模型网关。一个密钥可以走 OpenAI、Anthropic 和 Gemini 三种接口，覆盖 Claude、GPT、Gemini、Grok、DeepSeek。带上游路由和故障切换、按 token 计费、限额，以及用量统计。
+
+- [FastAIToken](https://www.fastaitoken.com/)
+
+  统一网关。一个 OpenAI 兼容端点接入 GPT、Claude、Gemini、DeepSeek、Grok 等模型，并按模型、项目、成员和密钥记录用量。可以设预算和配额。套餐按并发和每分钟请求数分档。
+
+- [CCTK](https://www.cctk.ai/home)
+
+  多模型网关和控制台。接入 Claude、OpenAI 和 Gemini，兼容 Claude Code、Codex 和常见 SDK。余额按 TK 计，费用是上游官方 token 价格乘以该分组的倍率。提供日志、用量和限定范围的密钥。
+
+- [Code By AI](https://www.codebyai.net/)
+
+  预充值的多模型网关。一个密钥和一份余额覆盖 Claude、GPT、Codex、Gemini、Grok 和 DeepSeek。文本按 token 计费，图像按尺寸和张数计费。站点写明自己不托管模型，请求转发到上游。
+
+- [AICodeWith](https://aicodewith.ai/)
+
+  预付额度的模型聚合。一份额度可以在 DeepSeek、通义千问、Kimi、GLM 等模型之间使用，按实际用量计费，额度自购买起一年有效。面向接到编程工具里使用。
+
+- [DeepBricks](https://deepbricks.ai/)
+
+  GPT 系列模型的接口站。页面列出各模型的输入、输出和缓存价格，并写明低于 OpenAI 官方标价。可用模型和价目以页面当时展示为准。
+
+- [TokenMilo](https://www.tokenmilo.com/zh/)
+
+  Claude 和 GPT 的接口站。一个密钥，兼容 Anthropic Messages 和 OpenAI Chat Completions。用 USDC 充值。站点公布各模型相对官方标价的折扣，以价格页为准。
+
+- [玄枢 API](https://www.xuanshuapi.com/)
+
+  OpenAI 兼容接口。可以用官方 Python 或 JavaScript SDK 把请求指到玄枢。该密钥实际能调用哪些模型，以控制台里列出的为准。
+
+- [UU API](https://uuapi.io/)
+
+  同时提供 Anthropic、OpenAI 和 Gemini 三种入口。密钥按分组绑定上游平台，聊天接口会做协议转换。可用端点以该密钥所属分组为准。
+
+- [H API](https://hapiopen.cc/)
+
+  接入 GPT、Claude 和图像模型。兼容常见 SDK，覆盖对话、编程协作和生图。可用模型、分组和价格以账户里的配置为准。
+
+- [APIKEY.FAN](https://apikey.fan/)
+
+  模型网关，并带一个桌面工具，把密钥写进本机的 Codex、Claude 和 Gemini 客户端。覆盖 Claude、ChatGPT、Gemini、DeepSeek 等。价格按分组倍率计算，以价格页为准。
+
+- [FlapCode](https://flapcode.com/)
+
+  面向 Claude Code 和 Codex 的编程套餐。站点写明每位用户使用独立账户，额度实时更新。套餐档位以站内当时页面为准。
+
+- [Augmunt](https://www.augmunt.com/)
+
+  Claude 和 Codex 的路由平台，另有 AgentDesk 桌面客户端。可以托管自己的账号，也可以由平台按官方标价代购账号。订阅费算在独立运行环境上。
 
 #### 文档
 
