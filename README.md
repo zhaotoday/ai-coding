@@ -5,7 +5,7 @@
 - **产品**：商业产品和托管服务，包括编程 Agent、设计工具和模型套餐。
 - **文档**和**笔记**：教程、手册和学习笔记。
 - **规范驱动开发**：先把需求和计划写成仓库里的文件，再让 Agent 写代码。这一节有讲解视频，以及 OpenSpec、Superpowers、Spec Kit 等仓库。
-- **开源**：按用途分成编程 Agent、工作台、Harness 与 Skills、规范与上下文、代码理解、代码审查、设计与 UI、模型网关、沙箱、垂直应用、教程和资源清单。每类按条目上的 GitHub Star 从高到低排列。2026-10-04 已在清单里的 Star 仍用当天的数字，2026-11-28 新补的条目用当天的数字。
+- **开源**：按用途分成编程 Agent、工作台、Harness 与 Skills、规范与上下文、代码理解、代码审查、设计与 UI、模型网关、沙箱、垂直应用、教程和资源清单。每类按条目上的 GitHub Star 从高到低排列。2026-10-04 已在清单里的 Star 仍用当天的数字，2026-11-28 和 2026-11-30 新补的条目用当天的数字。
 - **文章**：掘金上的实践笔记。
 
 仓库若已改名，条目使用当前仓库名。已经停更且没有后续项目的不收录；官方给出替代的，收替代。
@@ -36,7 +36,6 @@
 - [t3code](https://github.com/pingdotgg/t3code)
 - [addyosmani-agent-skills-zh](https://github.com/vinvcn/addyosmani-agent-skills-zh)
 - [mattpocock-skills-zh](https://github.com/devcxl/mattpocock-skills-zh)
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
 - [web-quality-skills](https://github.com/addyosmani/web-quality-skills)
 
 #### 产品
@@ -209,7 +208,7 @@
 
 #### 开源
 
-Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天的数字；2026-11-28 新补的条目用当天的数字。仓库若已改名，条目使用当前仓库名。每个分类内按条目上写的 Star 从高到低排列。没有公开 Star 的站点放在该分类末尾。
+Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天的数字；2026-11-28 和 2026-11-30 新补的条目用当天的数字。仓库若已改名，条目使用当前仓库名。每个分类内按条目上写的 Star 从高到低排列。没有公开 Star 的站点放在该分类末尾。
 
 ##### 编程 Agent 与 IDE
 
@@ -367,6 +366,10 @@ Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天�
 
   本地优先的跨平台桌面工作台，面向 Claude Code 和其他 Agent。一个应用里集中了多会话和全局搜索、用分支或 git worktree 启动、diff 审阅、内置浏览器预览、图形化权限审批、多模型（Claude、ChatGPT、Grok、本地端点）、MCP 和子 Agent 管理、Agent 团队、动态工作流、请求追踪、Computer Use、技能市场、桌面宠物，以及 H5、微信、飞书、钉钉、Telegram、WhatsApp 接入。macOS 上的 Computer Use 可以操作其他应用，同时不占用真实键鼠。站点 cchaha.ai。
 
+- [OpenBot](https://github.com/CopilotKit/OpenBot) · ⭐ 14,050
+
+  CopilotKit 做的可自托管 AI 同事工作区，官网 [open.bot](https://open.bot)。可以跑内置 Bot，也可以用 AG-UI 接上已有 Agent，包括 Claude Agent SDK。前端覆盖桌面、网页、iOS、Android、Slack 和 Teams。权限、审批和审计做在工作区 API 上，模型、工具和部署可以换成自己的。适合把已有 Agent 收成一个给团队用的工作区。
+
 - [ekko-studio](https://github.com/EKKOLearnAI/ekko-studio) · ⭐ 11,293
 
   本地优先的多 Agent 工作区，桌面应用和可自托管的 Web 控制台都有，覆盖聊天、编码和可视化流程。支持 Hermes Agent、Ekko Agent、Claude Code、Codex、Pi、Grok、OpenCode 和 DeepSeek Harness。npm 包是 `ekko-studio`。
@@ -410,6 +413,10 @@ Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天�
 - [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · ⭐ 132,883
 
   给编程 Agent 用的 UI/UX 设计技能，让生成界面时按一套设计情报来，而不是每次都从空白审美开始。覆盖多种平台和框架，站点 uupm.cc，有简体中文说明。适合在 Claude Code、Cursor、Codex 里做界面、又不想每次重写设计要求的人。
+
+- [code-simplification](https://github.com/addyosmani/agent-skills/blob/main/skills/code-simplification/SKILL.md) · ⭐ 121,476（所在仓库）
+
+  Addy Osmani 的 [agent-skills](https://github.com/addyosmani/agent-skills) 里的一个技能，给任何编程 Agent 用。它要求在不改变行为的前提下，把已经能跑的代码改得更容易读：先弄清这段代码为什么存在，再一次改一处并跑测试。目标是理解速度，不是更少的行数。同一仓库里还有测试驱动、规范驱动和代码审查等工程技能。
 
 - [claude-mem](https://github.com/thedotmack/claude-mem) · ⭐ 120,281
 
@@ -670,6 +677,10 @@ Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天�
 - [A2UI](https://github.com/a2ui-project/a2ui) · ⭐ 16,588
 
   Agent 到用户界面的开放格式：Agent 生成或填充可更新的富 UI，而不是只返回文本，并提供一组渲染器。当前生产版本是 v0.9.1，v1.0 规范仍是候选发布，v0.8 已过时。适合做「模型输出一块真正的界面」的产品。
+
+- [assistant-ui](https://github.com/assistant-ui/assistant-ui) · ⭐ 13,485
+
+  给 AI Agent 做前端的 TypeScript/React 库。运行时管会话、流式输出和工具调用，界面由 Thread、Message、Composer 这些组件拼出来，CLI 会把 UI 源码拷进项目。支持流式、推理过程、工具审批、附件、语音和生成式界面。后端通过适配器接 Vercel AI SDK、LangGraph 和 AG-UI。适合要在自己的产品里做聊天界面的人。
 
 - [dembrandt](https://github.com/dembrandt/dembrandt) · ⭐ 4,101
 
