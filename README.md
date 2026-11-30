@@ -318,6 +318,10 @@ Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天�
 
   给 Google Gemini CLI 做的响应式 Web 界面，桌面和手机都能用。可以看当前项目和会话、继续对话、开集成终端、在文件树里改文件，并带 Git 和会话管理。Gemini CLI 本身仍是执行引擎，这个仓库补的是随时可打开的图形壳。
 
+- [metis](https://github.com/Wholiver/metis) · ⭐ 443
+
+  开源编程 Agent，官网 [metisagent.tech](https://metisagent.tech/)。可以做成桌面应用、终端 CLI，或作为 Skill 装进 Codex、OpenCode 和 DeepSeek Harness。任务按规划、编码、审查、测试分给不同角色，每个项目的流程写在 `.metis/harness.json`，可以自己改。作者在 2026 年 11 月归档了仓库，最后一版还能安装，项目不再更新。
+
 - [mastra-code-ui](https://github.com/mastra-ai/mastra-code-ui) · ⭐ 58
 
   用 Mastra 和 Electron 做的桌面编程 Agent。通过 Mastra 的模型路由接 Claude、GPT、Gemini 等 70 多个模型，支持 Anthropic 和 OpenAI 的 OAuth 登录。会话按项目持久化，换 worktree 也能接着聊。工具包括看文件、按 AST 改代码、grep、glob、shell 和网页搜索，MCP 可按项目或全局配置，权限按工具类别做允许、询问或拒绝。
