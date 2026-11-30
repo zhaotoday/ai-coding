@@ -5,26 +5,11 @@
 - **产品**：商业产品和托管服务，包括编程 Agent、设计工具和模型套餐。
 - **编程模型中转**：第三方模型接口。一个密钥转发多家模型，价格、倍率和可用模型以各站当时页面为准。
 - **文档**和**笔记**：教程、手册和学习笔记。
-- **规范驱动开发**：先把需求和计划写成仓库里的文件，再让 Agent 写代码。这一节有讲解视频，以及 OpenSpec、Superpowers、Spec Kit 等仓库。
+- **规范驱动开发**：先把需求和计划写成仓库里的文件，再让 Agent 写代码。这一节有讲解视频，以及 OpenSpec、Superpowers、Spec Kit、BMad Method 等仓库。
 - **开源**：按用途分成编程 Agent、工作台、Harness 与 Skills、规范与上下文、代码理解、代码审查、设计与 UI、模型网关、沙箱、垂直应用、教程和资源清单。每类按条目上的 GitHub Star 从高到低排列。2026-10-04 已在清单里的 Star 仍用当天的数字，2026-11-28 和 2026-11-30 新补的条目用当天的数字。
 - **文章**：掘金上的实践笔记。
 
 仓库若已改名，条目使用当前仓库名。已经停更且没有后续项目的不收录；官方给出替代的，收替代。
-
-#### 未分类
-
-- [pstack](https://github.com/backnotprop/pstack)
-- [openpencil](https://op.zseven.cn/)
-- [openpencil](https://github.com/ZSeven-W/openpencil)
-- [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
-- [agy-fast](https://github.com/INK-Q/agy-fast)
-- [oar](https://github.com/botiverse/oar)
-- [apiranking](https://apiranking.com/)
-- [aiapi](https://github.com/frank36512/aiapi)
-- [t3code](https://github.com/pingdotgg/t3code)
-- [addyosmani-agent-skills-zh](https://github.com/vinvcn/addyosmani-agent-skills-zh)
-- [mattpocock-skills-zh](https://github.com/devcxl/mattpocock-skills-zh)
-- [web-quality-skills](https://github.com/addyosmani/web-quality-skills)
 
 #### 产品
 
@@ -178,6 +163,16 @@
 
   Claude 和 Codex 的路由平台，另有 AgentDesk 桌面客户端。可以托管自己的账号，也可以由平台按官方标价代购账号。订阅费算在独立运行环境上。
 
+下面两则是中转站名录，不是中转平台。名单、排名和实测数字以各页当时内容为准，这里不转载。
+
+- [API Ranking](https://apiranking.com/)
+
+  中转站对比站。站点自己比较价格、缓存命中、等待时间，以及返回是否和标价、官方模型一致。比较结果是它测的，下单前仍要看目标站当时的价格和模型。
+
+- [aiapi](https://github.com/frank36512/aiapi) · ⭐ 45
+
+  一份仍在更新的第三方中转站链接合集。作者按国内综合、开源模型、编程工具专用和国际站点分类，并写明只做整理、不做推荐。仓库说明的最近整理日期是 2026 年 11 月 28 日。
+
 #### 文档
 
 - [OpenSpec-practise](https://github.com/ForceInjection/OpenSpec-practise)
@@ -238,9 +233,17 @@
 
   `mattpocock/skills` 的简体中文版。只翻译说明文字，目录名、技能名、命令、代码、路径和工具标识保持英文，避免装上之后跑不起来。面向中文开发者，以及主要用中文交互的模型。翻译按内容同步上游，不复制上游的 Git 历史。
 
+- [mattpocock-skills-zh](https://github.com/devcxl/mattpocock-skills-zh)
+
+  另一份 `mattpocock/skills` 简体中文译本，维护者是 devcxl，和上面 vinvcn 的仓库不是同一份。说明文字译成中文，技能仍按上游的工程流程：先问清需求、建立项目用语，再用测试驱动实现。作者写明每天中午与上游同步。
+
 - [spec-kit](https://github.com/github/spec-kit)
 
   GitHub 的开源 Spec Kit。给编程 Agent 提供可复用的流程、模板和要留下来的产物，三条入口互不绑定：用规范做功能、用缺陷修复流程查因并验证、用想法评估决定做不做。核心是规范驱动开发，后两条是按需安装的扩展。需要 Python 3.11+ 和 uv，用 `specify` 初始化项目并接到已有的编程 Agent。文档有简体中文。
+
+- [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
+
+  BMad Method，敏捷的 AI 驱动开发方法。小改动直接构建；复杂需求再展开成规格、体验、架构和工单，决定写在仓库里，下一轮还能接着用。入口是 `bmad` 这个协调 Agent，专业角色按任务上场，而不是一次把几十个技能塞进上下文。文档在 [docs.bmad-method.org](https://docs.bmad-method.org/)。可以和已有的编程 Agent 一起用。开源分类里也有这个仓库。
 
 - [gstack](https://github.com/garrytan/gstack)
 
@@ -430,6 +433,10 @@ Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天�
 
   macOS 菜单栏或刘海处的开源控制中心，用来看编程 Agent 的会话、批准操作，并一键跳回对应终端。本地优先，无账号无遥测，SwiftUI 原生应用，GPL-3.0。支持 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Pi 等 13 个 Agent，以及 Terminal、Ghostty、iTerm2、VS Code、JetBrains 等终端和 IDE。它是 Vibe Island 的开源替代，不是又一个会写代码的 Agent。
 
+- [oar](https://github.com/botiverse/oar) · ⭐ 814
+
+  Open Agent Runtime，给各种编程 Agent 运行时用的同一套编程接口。换 Claude Code、Codex、Cursor、Pi、OpenCode 等运行时，调用方代码不用改。一次会话能看到带归属的事件，也能中途改口、挂上自己的工具。登录走各运行时自己的流程，OAR 不经手令牌。它是做工作台的库，npm 包是 `@botiverse/oar`，本身不是又一块看板。
+
 - [agentrove](https://github.com/Mng-dev-ai/agentrove) · ⭐ 332
 
   可自托管的编程工作区，用 ACP 适配器同时跑 Antigravity、Claude Code、Codex、Copilot、Cursor、Grok 和 OpenCode。每个工作区可以是 Docker 或本机沙箱，里面有聊天、编辑器、终端、文件树、diff、密钥和 git。工作区可以来自空目录、git clone、本地文件夹或 GitHub 仓库。
@@ -440,7 +447,7 @@ Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天�
 
 - [mattpocock/skills](https://github.com/mattpocock/skills) · ⭐ 334,439
 
-  Matt Pocock 公开的工程师技能目录，直接来自他给 Agent 用的 `.agents`。技能用来把需求问清、按测试驱动实现，并检查架构。装进 Claude Code、Codex 或 Cursor 后，Agent 按这些步骤走，而不是接到一句需求就改文件。规范驱动一节里的中文译本对的是这个仓库。
+  Matt Pocock 公开的工程师技能目录，直接来自他给 Agent 用的 `.agents`。技能用来把需求问清、按测试驱动实现，并检查架构。装进 Claude Code、Codex 或 Cursor 后，Agent 按这些步骤走，而不是接到一句需求就改文件。规范驱动一节里有两份中文译本，分别由 vinvcn 和 devcxl 维护。
 
 - [ECC](https://github.com/affaan-m/ECC) · ⭐ 272,524
 
@@ -464,7 +471,7 @@ Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天�
 
 - [code-simplification](https://github.com/addyosmani/agent-skills/blob/main/skills/code-simplification/SKILL.md) · ⭐ 121,476（所在仓库）
 
-  Addy Osmani 的 [agent-skills](https://github.com/addyosmani/agent-skills) 里的一个技能，给任何编程 Agent 用。它要求在不改变行为的前提下，把已经能跑的代码改得更容易读：先弄清这段代码为什么存在，再一次改一处并跑测试。目标是理解速度，不是更少的行数。同一仓库里还有测试驱动、规范驱动和代码审查等工程技能。
+  Addy Osmani 的 [agent-skills](https://github.com/addyosmani/agent-skills) 里的一个技能，给任何编程 Agent 用。它要求在不改变行为的前提下，把已经能跑的代码改得更容易读：先弄清这段代码为什么存在，再一次改一处并跑测试。目标是理解速度，不是更少的行数。同一仓库里还有测试驱动、规范驱动和代码审查等工程技能。简体中文译本列在本类末尾。
 
 - [claude-mem](https://github.com/thedotmack/claude-mem) · ⭐ 120,281
 
@@ -502,6 +509,10 @@ Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天�
 
   开源的 AI 编程 harness 构建器，把规划、实现、验证、审查、开 PR 写成 YAML 工作流，再在各个项目里重复执行。类比是 Dockerfile 之于环境和 GitHub Actions 之于 CI。作者要解决的问题是：同一句「修这个 bug」，模型每次可能跳过计划或测试。
 
+- [pstack](https://github.com/backnotprop/pstack) · ⭐ 5,519
+
+  Poteto 在 Cursor 里日常使用的工程技能包。这个仓库是 Cursor 插件目录中 pstack 的独立镜像，由 backnotprop 维护，装进 Claude Code、Codex、Pi、Cursor 和 OpenCode 也能用。主入口按场景走一套严谨流程：先查清问题，再改代码并核对结果，目标是少写、写得可验证，而不是堆行数。同一维护者还有名单里的 Plannotator。
+
 - [teamai-cli](https://github.com/Tencent/teamai-cli) · ⭐ 5,114
 
   腾讯开源的 TeamAI，口号是让整个团队而不是个人变成 AI native。它把分散在各人机器和各个 Agent 上的做法收成团队共用的技能和约定，通过 `/teamai` 从零建团队或加入已有团队。安装方式是把仓库里的 teamai skill 交给你已经在用的 AI 工具。适合一个小组要共享同一套 Agent 工作方式，而不是每个人各写一份 CLAUDE.md。
@@ -522,9 +533,17 @@ Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天�
 
   作者从 Claude Code 发布日起在自己的 AI 创业公司里积累的工作流和配置，配有 YouTube 讲解。其中包括一套自动代码审查：用 slash command 和 GitHub Actions 做双环，让 Agent 先处理语法、完整性和常规问题。它是可抄的流程样例，不是通用平台。
 
+- [web-quality-skills](https://github.com/addyosmani/web-quality-skills) · ⭐ 3,151
+
+  Addy Osmani 的网页质量技能，按 Lighthouse、Core Web Vitals、WCAG 和搜索可见性来查页面。覆盖性能、无障碍、SEO 和常见最佳实践。有浏览器测量时用实测，没有时退回静态检查。不绑定具体框架，用 `npx skills` 装进已有的编程 Agent。
+
 - [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) · ⭐ 2,867
 
   一套 AI 营销技能，大约 120 个，覆盖叙事、SEO/GEO、社交、邮件、投放、达人和发布。可以当插件、可移植 skill，或组成 8 个机器人的团队，共用一份契约，并用 TALE、CORE-EEAT、CITE、ECHO、SEND、ROAS、STAR、RAMP 这 8 道门禁做检查。
+
+- [agy-fast](https://github.com/INK-Q/agy-fast) · ⭐ 2,859
+
+  Google Antigravity 的本地 MCP 插件。把高频搜索、符号大纲、多文件修改和构建检查收成更少的本地调用，并在会话开始时注入一份工作区快照。作者给出的幅度大约是少三成轮次、少三成额度和少四成上传，同时不改 Antigravity 自己的界面和 diff。也可以只作为普通 MCP 挂到别的主机上。
 
 - [nuxt-skills](https://github.com/onmax/nuxt-skills) · ⭐ 716
 
@@ -533,6 +552,10 @@ Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天�
 - [moyu](https://github.com/uucz/moyu) · ⭐ 311
 
   给 AI 编程助手的反过度设计规则，带 Agent hooks 和提交前检查。你让它修一个 bug 时，规则把改动限制在任务范围内，少顺手重构。支持 Claude Code、Cursor、Codex 等常见助手。
+
+- [addyosmani-agent-skills-zh](https://github.com/vinvcn/addyosmani-agent-skills-zh) · ⭐ 58
+
+  [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) 的简体中文译本。上面的 code-simplification 就出自这个英文仓库。只翻译说明文字，技能仍覆盖从规格、计划、实现、测试到审查和发布。翻译按内容同步上游，不是上游 Git 历史的镜像。
 
 ##### 规范驱动与上下文工程
 
@@ -549,6 +572,10 @@ Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天�
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) · ⭐ 71,013
 
   给 AI 编程助手用的规范驱动开发框架。作者强调流程是流动的、可迭代的、偏简单，并且优先照顾已有代码库而不是只适合从零开始的项目。新的 artifact 工作流用 `/opsx:propose` 从一句话提议开始，再生成可跟踪的规范产物。npm 包是 `@fission-ai/openspec`。
+
+- [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) · ⭐ 55,941
+
+  BMad Method，敏捷的 AI 驱动开发方法。小改动直接构建；复杂需求再写成规格、体验、架构和工单，让决定留在仓库里。`bmad` 负责协调，专业角色按任务上场。文档在 [docs.bmad-method.org](https://docs.bmad-method.org/)。规范驱动一节里也有这个仓库。
 
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) · ⭐ 27,278
 
@@ -729,6 +756,10 @@ Star 数取自 GitHub 页面。2026-10-04 已在清单里的条目仍用当天�
 - [assistant-ui](https://github.com/assistant-ui/assistant-ui) · ⭐ 13,485
 
   给 AI Agent 做前端的 TypeScript/React 库。运行时管会话、流式输出和工具调用，界面由 Thread、Message、Composer 这些组件拼出来，CLI 会把 UI 源码拷进项目。支持流式、推理过程、工具审批、附件、语音和生成式界面。后端通过适配器接 Vercel AI SDK、LangGraph 和 AG-UI。适合要在自己的产品里做聊天界面的人。
+
+- [openpencil](https://github.com/ZSeven-W/openpencil) · ⭐ 7,406
+
+  开源的 AI 矢量设计工具，用 Rust 写，桌面端和网页都能跑。用提示词在画布上出界面，多个 Agent 可以同时改一块版面的不同区域。设计稿是可 diff 的 `.op` 文件，能导出 React + Tailwind 或 HTML + CSS，也带 MCP，让终端里的编程 Agent 读写设计稿。官网是 [op.zseven.cn](https://op.zseven.cn/)，同一站点也在 [op.zseven.tech](https://op.zseven.tech/)。
 
 - [dembrandt](https://github.com/dembrandt/dembrandt) · ⭐ 4,101
 
