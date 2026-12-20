@@ -825,6 +825,10 @@ Star 数取自 GitHub，截至 2026-11-30。仓库若已改名，条目使用当
 
   用 Python 把本机 Gemini CLI 包成 OpenAI 兼容的 `/v1/chat/completions`，可用 `uvx` 零配置启动，基于 FastAPI。默认端口 8765。和上面的 Workers 版本相比，这个代理跑在你自己的机器上，Gemini CLI 需要先登录过。有中文 README。
 
+- [juhe-ai](https://github.com/huanmin123/juhe-ai) · ⭐ 105（2026-12-20）
+
+  自托管的 AI 网关，让 Codex、Claude Code 和使用 OpenAI SDK 的应用共用一组上游账户。可以按项目签发 API Key、设置额度和到期时间。上游在开始输出前返回限流错误时，网关可按策略切换到备用账户；已经输出部分内容后断流，则不会拼接另一个账户的回答。
+
 - [CodingPlanQuota](https://github.com/MeIotCOM/CodingPlanQuota) · ⭐ 42
 
   用 uni-app x 做的手机应用，查看智谱 GLM、Kimi、MiniMax、ZenMux、OpenCode Go、火山方舟、DeepSeek 以及自定义中转的 5 小时、每周、每月编程套餐余量和重置倒计时。无后端，密钥不出设备。支持 Android、iOS 和 HarmonyOS NEXT。作者说桌面端继续用 cc-switch，这个应用补的是手机上的额度查看。
