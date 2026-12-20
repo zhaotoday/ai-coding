@@ -705,9 +705,9 @@ Star 数取自 GitHub，截至 2026-11-30。仓库若已改名，条目使用当
 
   从真实网站整理出的 `DESIGN.md` 集合。`DESIGN.md` 是 Google Stitch 提出的纯文本设计系统，Agent 读它来保持视觉一致，对应关系类似 `AGENTS.md` 管怎么做、`DESIGN.md` 管看起来怎样。把一份文件放进项目再让 Agent 按它做页面即可。集合覆盖 Claude、Vercel、Cursor、Linear 一类产品的用色、字体和布局规则，站点是 getdesign.md。
 
-- [archify](https://github.com/tt-a1i/archify) · ⭐ 101,655
+- [archify](https://github.com/tt-a1i/archify) · ⭐ 112,512（2026-12-20）
 
-  给 Claude Code、Codex 等 Agent 的技能：把一句话、一份计划或一个代码库变成可交互的 HTML 图。用途从行程、学习地图到系统结构都有，生成后可以自己改、自己分享。有简体中文说明和在线示例。它产出的是可浏览的可视化，不是另一份 Mermaid 源码。
+  给 Claude Code、Codex、Cursor 等 Agent 的技能。把想法、文档或代码库做成交互图或单页说明，生成的 HTML 文件可以离线查看、编辑和分享。分析代码库时，能在架构图上标出循环依赖、模块耦合等问题，并链接到对应源码。审查 PR 时，可以直接在图上看哪些模块发生了变化。
 
 - [hallmark](https://github.com/Nutlope/hallmark) · ⭐ 63,328
 
