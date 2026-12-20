@@ -115,9 +115,13 @@
 
   多模型网关。一个密钥可以走 OpenAI、Anthropic 和 Gemini 三种接口，覆盖 Claude、GPT、Gemini、Grok、DeepSeek。带上游路由和故障切换、按 token 计费、限额，以及用量统计。
 
+- [Amux AI](https://amux.ai/zh)
+
+  多模型 API 网关，支持 Claude Code 和 Codex。可以比较同一模型在不同供应商的报价，按价格或延迟选择线路，也可以接入自有密钥（BYOK），在限流或故障时自动切换供应商。官网注明不向中国大陆地区提供服务。
+
 - [FastAIToken](https://www.fastaitoken.com/)
 
-  统一网关。一个 OpenAI 兼容端点接入 GPT、Claude、Gemini、DeepSeek、Grok 等模型，并按模型、项目、成员和密钥记录用量。可以设预算和配额。套餐按并发和每分钟请求数分档。
+  通过一个 OpenAI 兼容端点接入 GPT、Claude、Gemini、DeepSeek、Grok 等模型。按可用性、延迟和成本选择上游，遇到超时或限流时自动切换。按模型、项目、成员和密钥统计用量，支持设置预算和配额。套餐按并发和每分钟请求数分档。
 
 - [CCTK](https://www.cctk.ai/home)
 
