@@ -653,6 +653,10 @@ Star 数取自 GitHub，截至 2026-11-30。仓库若已改名，条目使用当
 
   阿里巴巴开源的 AI 代码审查 CLI。内部版本服务过大量开发者并报出大量缺陷，开源后只要配置模型端点即可使用。它读 Git diff，把改动交给可使用工具的 Agent，输出行级评论；Agent 可以再读完整文件。架构是确定性流水线加 LLM，内置空指针、线程安全、XSS、SQL 注入等多语言规则，兼容 OpenAI 和 Anthropic 接口。有简体中文文档。
 
+- [security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 89,072（2026-12-20）
+
+  Cloudflare 开源的编程 Agent 安全审计技能。可审查整个代码库、按既有审计结果检查 CI 中的代码变更，也可用多阶段工作流验证安全发现并生成结构化报告。支持 Codex、Claude Code、OpenCode 等 Agent；项目建议在容器或虚拟机中运行，因为审计过程会读取待检查代码并执行命令。
+
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) · ⭐ 28,274
 
   扫描 AI Agent 技能的安全工具。它在 Claude Code、Codex 等技能目录里查找漏洞、恶意模式、提示注入、数据外传和供应链风险。适合在安装第三方 skill 之前先做一遍检查，而不是等技能已经进了会话。
